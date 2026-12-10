@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Prashik Patil 👋
 
-<!--
-**prashik2510/prashik2510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Frontend Developer | BE Graduate
 
-Here are some ideas to get you started:
+I'm an Electronics and Telecommunication Engineering graduate interested in frontend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently improving my skills in Angular and TypeScript.
+- 💻 Interested in building responsive and user-friendly web applications.
+- 🚀 Learning by developing practical projects.
+
+### 🛠️ Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Angular
+- TypeScript
+- JSON Server
+- Git & GitHub
+- Responsive Web Design
+
+### 📌 My Projects
+
+| Project | Technologies | Repository |
+|---|---|---|
+| HR Management System | Angular, TypeScript, JSON Server | [View Project](https://github.com/prashik2510/hr-management-system) |
+| To-Do List Web App | HTML, CSS, JavaScript | [View Project](https://github.com/prashik2510/todo-list-web-app) |
+| Amazon Homepage Clone | HTML, CSS | [View Project](https://github.com/prashik2510/AmazonClone) |
+| Personal Portfolio | HTML, CSS, JavaScript | [View Project](https://github.com/prashik2510/responsive-personal-portfolio) |
+
+### 🔗 Connect With Me
+
+- GitHub: [@prashik2510](https://github.com/prashik2510)
+- LinkedIn: Add your LinkedIn profile URL here
+
+---
+
+⭐ Thanks for visiting my profile!
