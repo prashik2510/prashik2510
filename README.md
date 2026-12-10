@@ -31,7 +31,7 @@ I'm an Electronics and Telecommunication Engineering graduate interested in fron
 ### 🔗 Connect With Me
 
 - GitHub: [@prashik2510](https://github.com/prashik2510)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/prashik-patil-2510p
 
 ---
 
